@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+
+  --color-primary: #C8321A;
+  --color-primary-dark: #A02515;
+  --color-secondary: #2A7A3B;
+  --color-gold: #D4A017;
+  --color-cream: #F5F0E8;
+  --color-linen: #F0EAD6;
+  --color-maroon: #7B3B2B;
+  --color-charcoal: #1A1A1A;
+  --color-muted: #6B6560;
+  --color-card-bg: #FFFFFF;
+
+  --radius-xl2: 1rem;
+  --radius-xl3: 1.5rem;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-cream text-charcoal antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif tracking-tight;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-cream;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-primary/40 rounded-full hover:bg-primary/60 transition-colors;
+}
